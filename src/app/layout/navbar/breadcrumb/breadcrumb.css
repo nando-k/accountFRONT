@@ -1,0 +1,22 @@
+:host {
+	display: block;
+}
+
+.breadcrumb {
+	margin-bottom: 0;
+}
+
+.breadcrumb-item+.breadcrumb-item::before {
+	color: rgba(255, 255, 255, .6);
+}
+
+.breadcrumb-item,
+.breadcrumb-item a {
+	font-size: .875rem;
+	text-decoration: none;
+}
+
+h6 {
+	margin-bottom: 0;
+	line-height: 1.3;
+}

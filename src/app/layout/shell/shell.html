@@ -1,0 +1,11 @@
+<div class="min-height-300 bg-dark position-absolute w-100"></div>
+
+<app-sidenav />
+
+<main [ngClass]="classes()" [ngStyle]="styles()">
+	<app-navbar />
+	<div class="container-fluid py-4">
+		<router-outlet />
+		<app-footer />
+	</div>
+</main>

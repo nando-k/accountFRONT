@@ -1,0 +1,34 @@
+:host {
+	display: block;
+	min-width: 260px;
+}
+
+.navbar-search {
+	width: 100%;
+}
+
+.input-group {
+	flex-wrap: nowrap;
+}
+
+.input-group-text {
+	border-right: 0;
+	background: #fff;
+}
+
+.form-control {
+	border-left: 0;
+	box-shadow: none;
+}
+
+.form-control:focus {
+	border-color: #ced4da;
+	box-shadow: none;
+}
+
+@media (max-width:991.98px) {
+	:host {
+		width: 100%;
+		margin-bottom: 1rem;
+	}
+}

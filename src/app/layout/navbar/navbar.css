@@ -1,0 +1,27 @@
+:host {
+	display: block;
+}
+
+.navbar-main {
+	min-height: 4.75rem;
+	transition:
+		box-shadow .25s ease,
+		background-color .25s ease,
+		border-color .25s ease;
+}
+
+.container-fluid {
+	display: flex;
+	align-items: center;
+}
+
+#navbarBlur {
+	z-index: 1020;
+}
+
+@media (max-width:991.98px) {
+	.navbar-main {
+		padding-top: .75rem;
+		padding-bottom: .75rem;
+	}
+}

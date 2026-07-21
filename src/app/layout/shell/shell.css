@@ -1,0 +1,19 @@
+:host {
+	display: block;
+}
+
+.main-content {
+	min-height: 100vh;
+	transition:
+		margin-left .25s cubic-bezier(.34, 1.61, .7, 1),
+		padding .25s,
+		transform .25s,
+		width .25s;
+	will-change: margin-left;
+}
+
+@media(max-width:1199.98px) {
+	.main-content {
+		margin-left: 0 !important;
+	}
+}

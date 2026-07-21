@@ -1,0 +1,23 @@
+:host {
+	display: contents;
+}
+
+.nav-link {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	height: 2.5rem;
+	width: 2.5rem;
+	border-radius: 50%;
+	transition:
+		background-color .2s ease,
+		color .2s ease;
+}
+
+.nav-link:hover {
+	background: rgba(0, 0, 0, .05);
+}
+
+.fixed-plugin-button-nav {
+	font-size: 1rem;
+}

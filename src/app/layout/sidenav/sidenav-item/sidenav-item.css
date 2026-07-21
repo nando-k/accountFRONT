@@ -1,0 +1,25 @@
+.nav-item {
+	width: 100%;
+}
+
+.nav-link {
+	cursor: pointer;
+	display: flex;
+	align-items: center;
+}
+
+.transition {
+	transition: .25s;
+}
+
+.rotate {
+	transform: rotate(-180deg);
+}
+
+.nav .nav {
+	padding-left: 1rem;
+}
+
+.badge {
+	font-size: .65rem;
+}

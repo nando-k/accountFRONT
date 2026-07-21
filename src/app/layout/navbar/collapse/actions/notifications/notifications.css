@@ -1,0 +1,42 @@
+:host {
+	display: block;
+}
+
+.nav-link {
+	position: relative;
+}
+
+.notification-dot {
+	position: absolute;
+	top: 2px;
+	right: -2px;
+	width: .55rem;
+	height: .55rem;
+	border-radius: 50%;
+	background: #f5365c;
+	border: 2px solid #fff;
+}
+
+.dropdown-menu {
+	display: block;
+	min-width: 20rem;
+	border: 0;
+	box-shadow: 0 1rem 3rem rgba(0, 0, 0, .15);
+	animation: dropdown .18s ease;
+}
+
+.dropdown-item {
+	cursor: pointer;
+}
+
+@keyframes dropdown {
+	from {
+		opacity: 0;
+		transform: translateY(-8px);
+	}
+
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}

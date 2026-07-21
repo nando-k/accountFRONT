@@ -1,0 +1,46 @@
+:host {
+	display: block;
+}
+
+.sidenav-header {
+	position: relative;
+	height: 4.875rem;
+	display: flex;
+	align-items: center;
+}
+
+.navbar-brand {
+	height: 100%;
+	padding: 1rem;
+	white-space: nowrap;
+	overflow: hidden;
+	text-decoration: none;
+}
+
+.navbar-brand-img {
+	flex-shrink: 0;
+	transition: transform .25s;
+}
+
+.navbar-brand span {
+	opacity: 1;
+	transition:
+		opacity .2s,
+		transform .2s;
+}
+
+.g-sidenav-mini:not(.g-sidenav-hover) .navbar-brand span {
+	opacity: 0;
+	transform: translateX(-10px);
+	pointer-events: none;
+}
+
+.g-sidenav-mini.g-sidenav-hover .navbar-brand span {
+	opacity: 1;
+	transform: none;
+}
+
+.fa-times {
+	font-size: 1rem;
+	z-index: 5;
+}

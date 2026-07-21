@@ -1,0 +1,9 @@
+<div class="ms-md-auto pe-md-3 d-flex align-items-center navbar-search">
+	<div class="input-group">
+		<span class="input-group-text text-body">
+			<i class="fas fa-search" aria-hidden="true"></i>
+		</span>
+		<input type="text" class="form-control" placeholder="Buscar..." [ngModel]="value()"
+			(ngModelChange)="search($event)">
+	</div>
+</div>

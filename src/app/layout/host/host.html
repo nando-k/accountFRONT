@@ -1,0 +1,8 @@
+<div class="g-sidenav-show bg-gray-100" [ngClass]="body()">
+	<app-shell/>
+	<app-configurator/>
+
+	@if(overlay()){
+		<div class="fixed-plugin-backdrop fade show" (click)="closeSidebar()"></div>
+	}
+</div>

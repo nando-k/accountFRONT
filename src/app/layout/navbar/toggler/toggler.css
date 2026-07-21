@@ -1,0 +1,39 @@
+:host {
+	display: flex;
+	align-items: center;
+}
+
+.navbar-toggler {
+	border: 0;
+	padding: .35rem;
+	cursor: pointer;
+	background: transparent;
+}
+
+.navbar-toggler:focus {
+	box-shadow: none;
+}
+
+.navbar-toggler-icon {
+	display: inline-flex;
+	flex-direction: column;
+	justify-content: center;
+	width: 24px;
+	height: 24px;
+}
+
+.navbar-toggler-bar {
+	display: block;
+	width: 18px;
+	height: 2px;
+	margin: 2px auto;
+	border-radius: 2px;
+	background: #fff;
+	transition: all .25s ease;
+}
+
+@media (min-width:1200px) {
+	:host {
+		display: none;
+	}
+}

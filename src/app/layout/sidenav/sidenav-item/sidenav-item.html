@@ -1,0 +1,43 @@
+@for(item of items;track trackBy($index,item)){
+	@if(!item.hidden){
+		<li class="nav-item">
+			@if(item.children?.length){
+				<a appRipple class="nav-link" [class.active]="item.active" [class.disabled]="item.disabled" (click)="toggle(item)">
+					<div class="icon icon-shape icon-sm text-center d-flex align-items-center justify-content-center">
+						@if(item.icon){
+							<i [class]="item.icon"></i>
+						}
+					</div>
+					<span class="nav-link-text ms-1">{{item.title}}</span>
+
+					@if(item.badge){
+						<span class="badge ms-auto" [class]="'bg-'+(item.badgeColor??'primary')">
+							{{item.badge}}
+						</span>
+					}
+					<i class="fas fa-chevron-down sidenav-arrow" [class.rotate-180]="item.expanded"></i>
+				</a>
+
+				<div [appCollapse]="!item.expanded">
+					<ul class="nav nav-sm flex-column">
+						<app-sidenav-item [items]="item.children ?? []" />
+					</ul>
+				</div>
+			}@else{
+				<a appRipple class="nav-link" routerLinkActive="active" [routerLink]="item.route!" [class.disabled]="item.disabled" (click)="toggle(item)">
+					<div class="icon icon-shape icon-sm text-center d-flex align-items-center justify-content-center">
+						@if(item.icon){
+							<i [class]="item.icon"></i>
+						}
+					</div>
+					<span class="nav-link-text ms-1">{{item.title}}</span>
+					@if(item.badge){
+						<span class="badge ms-auto" [class]="'bg-'+(item.badgeColor??'primary')">
+							{{item.badge}}
+						</span>
+					}
+				</a>
+			}
+		</li>
+	}
+}

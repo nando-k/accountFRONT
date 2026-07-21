@@ -1,0 +1,12 @@
+<li class="nav-item d-flex align-items-center">
+	<a routerLink="/login" class="nav-link text-white font-weight-bold px-0">
+		@if(avatar()){
+			<img [src]="avatar()!" class="navbar-avatar me-2" alt="avatar">
+		}@else{
+			<i class="fa fa-user me-sm-1"></i>
+		}
+		<span class="d-sm-inline d-none">
+			{{name()}}
+		</span>
+	</a>
+</li>

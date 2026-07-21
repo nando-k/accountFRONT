@@ -1,0 +1,24 @@
+:host {
+	display: block;
+	flex: 1 1 auto;
+}
+
+@media (min-width:992px) {
+	:host {
+		display: flex;
+		justify-content: flex-end;
+		align-items: center;
+	}
+
+	.navbar-collapse {
+		display: flex !important;
+		align-items: center;
+		justify-content: flex-end;
+	}
+}
+
+@media (max-width:991.98px) {
+	.navbar-collapse {
+		padding-top: .75rem;
+	}
+}
